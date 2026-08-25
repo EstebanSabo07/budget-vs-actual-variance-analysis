@@ -120,7 +120,15 @@ def margin_by_month(connection) -> None:
     axes.fill_between(positions, data["actual_gross_margin_pct"], data["budget_gross_margin_pct"],
                       color=UNFAVOURABLE, alpha=0.10)
 
-    gap = data["budget_gross_margin_pct"].mean() - data["actual_gross_margin_pct"].mean()
+    # the gap quoted on the chart is the period margin, not the average of the
+    # monthly margins, so it matches the figure in the P&L and the commentary
+    pnl = connection.execute(
+        "SELECT line_item, budget, actual FROM pnl_summary WHERE line_item IN ('Revenue', 'Gross profit')"
+    ).df().set_index("line_item")
+    gap = (
+        100 * pnl.loc["Gross profit", "budget"] / pnl.loc["Revenue", "budget"]
+        - 100 * pnl.loc["Gross profit", "actual"] / pnl.loc["Revenue", "actual"]
+    )
     axes.annotate(
         f"{gap:.1f} pp below plan\nall half",
         xy=(positions[2], (data["budget_gross_margin_pct"][2] + data["actual_gross_margin_pct"][2]) / 2),
