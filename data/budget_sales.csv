@@ -1,0 +1,145 @@
+month,country,product_line,budget_units,budget_unit_price,budget_unit_cost
+2026-01-01,Costa Rica,Surgical,102,880.0,545.0
+2026-01-01,Costa Rica,Diagnostics,168,460.0,275.0
+2026-01-01,Costa Rica,Patient Monitoring,65,1240.0,790.0
+2026-01-01,Costa Rica,Consumables,1208,42.0,27.5
+2026-01-01,Mexico,Surgical,187,880.0,545.0
+2026-01-01,Mexico,Diagnostics,306,460.0,275.0
+2026-01-01,Mexico,Patient Monitoring,118,1240.0,790.0
+2026-01-01,Mexico,Consumables,2203,42.0,27.5
+2026-01-01,Colombia,Surgical,132,880.0,545.0
+2026-01-01,Colombia,Diagnostics,217,460.0,275.0
+2026-01-01,Colombia,Patient Monitoring,84,1240.0,790.0
+2026-01-01,Colombia,Consumables,1563,42.0,27.5
+2026-01-01,Chile,Surgical,114,880.0,545.0
+2026-01-01,Chile,Diagnostics,188,460.0,275.0
+2026-01-01,Chile,Patient Monitoring,72,1240.0,790.0
+2026-01-01,Chile,Consumables,1350,42.0,27.5
+2026-01-01,Peru,Surgical,96,880.0,545.0
+2026-01-01,Peru,Diagnostics,158,460.0,275.0
+2026-01-01,Peru,Patient Monitoring,61,1240.0,790.0
+2026-01-01,Peru,Consumables,1137,42.0,27.5
+2026-01-01,Panama,Surgical,90,880.0,545.0
+2026-01-01,Panama,Diagnostics,148,460.0,275.0
+2026-01-01,Panama,Patient Monitoring,57,1240.0,790.0
+2026-01-01,Panama,Consumables,1066,42.0,27.5
+2026-02-01,Costa Rica,Surgical,109,880.0,545.0
+2026-02-01,Costa Rica,Diagnostics,173,460.0,275.0
+2026-02-01,Costa Rica,Patient Monitoring,71,1240.0,790.0
+2026-02-01,Costa Rica,Consumables,1220,42.0,27.5
+2026-02-01,Mexico,Surgical,200,880.0,545.0
+2026-02-01,Mexico,Diagnostics,316,460.0,275.0
+2026-02-01,Mexico,Patient Monitoring,130,1240.0,790.0
+2026-02-01,Mexico,Consumables,2225,42.0,27.5
+2026-02-01,Colombia,Surgical,142,880.0,545.0
+2026-02-01,Colombia,Diagnostics,224,460.0,275.0
+2026-02-01,Colombia,Patient Monitoring,92,1240.0,790.0
+2026-02-01,Colombia,Consumables,1579,42.0,27.5
+2026-02-01,Chile,Surgical,122,880.0,545.0
+2026-02-01,Chile,Diagnostics,194,460.0,275.0
+2026-02-01,Chile,Patient Monitoring,79,1240.0,790.0
+2026-02-01,Chile,Consumables,1364,42.0,27.5
+2026-02-01,Peru,Surgical,103,880.0,545.0
+2026-02-01,Peru,Diagnostics,163,460.0,275.0
+2026-02-01,Peru,Patient Monitoring,67,1240.0,790.0
+2026-02-01,Peru,Consumables,1148,42.0,27.5
+2026-02-01,Panama,Surgical,97,880.0,545.0
+2026-02-01,Panama,Diagnostics,153,460.0,275.0
+2026-02-01,Panama,Patient Monitoring,63,1240.0,790.0
+2026-02-01,Panama,Consumables,1077,42.0,27.5
+2026-03-01,Costa Rica,Surgical,123,880.0,545.0
+2026-03-01,Costa Rica,Diagnostics,180,460.0,275.0
+2026-03-01,Costa Rica,Patient Monitoring,85,1240.0,790.0
+2026-03-01,Costa Rica,Consumables,1245,42.0,27.5
+2026-03-01,Mexico,Surgical,224,880.0,545.0
+2026-03-01,Mexico,Diagnostics,329,460.0,275.0
+2026-03-01,Mexico,Patient Monitoring,155,1240.0,790.0
+2026-03-01,Mexico,Consumables,2270,42.0,27.5
+2026-03-01,Colombia,Surgical,159,880.0,545.0
+2026-03-01,Colombia,Diagnostics,233,460.0,275.0
+2026-03-01,Colombia,Patient Monitoring,110,1240.0,790.0
+2026-03-01,Colombia,Consumables,1611,42.0,27.5
+2026-03-01,Chile,Surgical,137,880.0,545.0
+2026-03-01,Chile,Diagnostics,201,460.0,275.0
+2026-03-01,Chile,Patient Monitoring,95,1240.0,790.0
+2026-03-01,Chile,Consumables,1391,42.0,27.5
+2026-03-01,Peru,Surgical,115,880.0,545.0
+2026-03-01,Peru,Diagnostics,170,460.0,275.0
+2026-03-01,Peru,Patient Monitoring,80,1240.0,790.0
+2026-03-01,Peru,Consumables,1172,42.0,27.5
+2026-03-01,Panama,Surgical,108,880.0,545.0
+2026-03-01,Panama,Diagnostics,159,460.0,275.0
+2026-03-01,Panama,Patient Monitoring,75,1240.0,790.0
+2026-03-01,Panama,Consumables,1098,42.0,27.5
+2026-04-01,Costa Rica,Surgical,136,880.0,545.0
+2026-04-01,Costa Rica,Diagnostics,187,460.0,275.0
+2026-04-01,Costa Rica,Patient Monitoring,97,1240.0,790.0
+2026-04-01,Costa Rica,Consumables,1257,42.0,27.5
+2026-04-01,Mexico,Surgical,247,880.0,545.0
+2026-04-01,Mexico,Diagnostics,342,460.0,275.0
+2026-04-01,Mexico,Patient Monitoring,177,1240.0,790.0
+2026-04-01,Mexico,Consumables,2292,42.0,27.5
+2026-04-01,Colombia,Surgical,176,880.0,545.0
+2026-04-01,Colombia,Diagnostics,243,460.0,275.0
+2026-04-01,Colombia,Patient Monitoring,125,1240.0,790.0
+2026-04-01,Colombia,Consumables,1627,42.0,27.5
+2026-04-01,Chile,Surgical,152,880.0,545.0
+2026-04-01,Chile,Diagnostics,209,460.0,275.0
+2026-04-01,Chile,Patient Monitoring,108,1240.0,790.0
+2026-04-01,Chile,Consumables,1405,42.0,27.5
+2026-04-01,Peru,Surgical,128,880.0,545.0
+2026-04-01,Peru,Diagnostics,176,460.0,275.0
+2026-04-01,Peru,Patient Monitoring,91,1240.0,790.0
+2026-04-01,Peru,Consumables,1183,42.0,27.5
+2026-04-01,Panama,Surgical,120,880.0,545.0
+2026-04-01,Panama,Diagnostics,165,460.0,275.0
+2026-04-01,Panama,Patient Monitoring,86,1240.0,790.0
+2026-04-01,Panama,Consumables,1109,42.0,27.5
+2026-05-01,Costa Rica,Surgical,138,880.0,545.0
+2026-05-01,Costa Rica,Diagnostics,191,460.0,275.0
+2026-05-01,Costa Rica,Patient Monitoring,99,1240.0,790.0
+2026-05-01,Costa Rica,Consumables,1257,42.0,27.5
+2026-05-01,Mexico,Surgical,252,880.0,545.0
+2026-05-01,Mexico,Diagnostics,348,460.0,275.0
+2026-05-01,Mexico,Patient Monitoring,180,1240.0,790.0
+2026-05-01,Mexico,Consumables,2292,42.0,27.5
+2026-05-01,Colombia,Surgical,179,880.0,545.0
+2026-05-01,Colombia,Diagnostics,247,460.0,275.0
+2026-05-01,Colombia,Patient Monitoring,127,1240.0,790.0
+2026-05-01,Colombia,Consumables,1627,42.0,27.5
+2026-05-01,Chile,Surgical,154,880.0,545.0
+2026-05-01,Chile,Diagnostics,213,460.0,275.0
+2026-05-01,Chile,Patient Monitoring,110,1240.0,790.0
+2026-05-01,Chile,Consumables,1405,42.0,27.5
+2026-05-01,Peru,Surgical,130,880.0,545.0
+2026-05-01,Peru,Diagnostics,180,460.0,275.0
+2026-05-01,Peru,Patient Monitoring,93,1240.0,790.0
+2026-05-01,Peru,Consumables,1183,42.0,27.5
+2026-05-01,Panama,Surgical,122,880.0,545.0
+2026-05-01,Panama,Diagnostics,169,460.0,275.0
+2026-05-01,Panama,Patient Monitoring,87,1240.0,790.0
+2026-05-01,Panama,Consumables,1109,42.0,27.5
+2026-06-01,Costa Rica,Surgical,113,880.0,545.0
+2026-06-01,Costa Rica,Diagnostics,177,460.0,275.0
+2026-06-01,Costa Rica,Patient Monitoring,74,1240.0,790.0
+2026-06-01,Costa Rica,Consumables,1232,42.0,27.5
+2026-06-01,Mexico,Surgical,206,880.0,545.0
+2026-06-01,Mexico,Diagnostics,322,460.0,275.0
+2026-06-01,Mexico,Patient Monitoring,135,1240.0,790.0
+2026-06-01,Mexico,Consumables,2248,42.0,27.5
+2026-06-01,Colombia,Surgical,146,880.0,545.0
+2026-06-01,Colombia,Diagnostics,229,460.0,275.0
+2026-06-01,Colombia,Patient Monitoring,96,1240.0,790.0
+2026-06-01,Colombia,Consumables,1595,42.0,27.5
+2026-06-01,Chile,Surgical,126,880.0,545.0
+2026-06-01,Chile,Diagnostics,198,460.0,275.0
+2026-06-01,Chile,Patient Monitoring,83,1240.0,790.0
+2026-06-01,Chile,Consumables,1378,42.0,27.5
+2026-06-01,Peru,Surgical,106,880.0,545.0
+2026-06-01,Peru,Diagnostics,166,460.0,275.0
+2026-06-01,Peru,Patient Monitoring,70,1240.0,790.0
+2026-06-01,Peru,Consumables,1160,42.0,27.5
+2026-06-01,Panama,Surgical,100,880.0,545.0
+2026-06-01,Panama,Diagnostics,156,460.0,275.0
+2026-06-01,Panama,Patient Monitoring,66,1240.0,790.0
+2026-06-01,Panama,Consumables,1088,42.0,27.5
