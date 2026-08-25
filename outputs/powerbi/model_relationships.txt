@@ -1,0 +1,17 @@
+Relationships to create in Power BI (one-to-many, single direction,
+dimension to fact):
+
+    dim_month[month_key]              1 -> *  fact_sales_plan_actual[month_key]
+    dim_month[month_key]              1 -> *  fact_opex[month_key]
+    dim_country[country]              1 -> *  fact_sales_plan_actual[country]
+    dim_product_line[product_line]    1 -> *  fact_sales_plan_actual[product_line]
+    dim_product_line[product_line]    1 -> *  fact_gross_profit_bridge[product_line]
+    dim_cost_centre[cost_centre]      1 -> *  fact_opex[cost_centre]
+
+Mark dim_month as the date table on month_key.
+
+Note that fact_gross_profit_bridge is only related to dim_product_line. The bridge
+is calculated on the full period at product line grain, so slicing it by month or
+by country would return numbers that do not add up to the period bridge. Leaving
+the relationship out is deliberate: it makes the wrong slice impossible instead of
+merely discouraged.
